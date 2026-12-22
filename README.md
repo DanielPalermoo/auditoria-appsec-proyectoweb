@@ -20,6 +20,12 @@ Auditoría de seguridad de aplicaciones (**AppSec**) realizada sobre `proyectowe
 
 > 🔒 Las claves de API citadas como evidencia en VULN-004 fueron reemplazadas por `[REDACTED]`.
 
+## 💻 Proyecto auditado
+
+El código del proyecto auditado, con las credenciales removidas, está disponible en:
+
+👉 **[DanielPalermoo/proyectoweb](https://github.com/DanielPalermoo/proyectoweb)**
+
 ## 📄 Informe completo
 
 👉 **[auditoria_proyectoweb.md](./auditoria_proyectoweb.md)**
